@@ -19,6 +19,27 @@
 
   <div id="map"></div>
 
+  
+<div class="form-container">
+      <label for="address">Address:</label>
+       <input type="text" id="address" name="address">
+
+     <div class="multiselect">
+  
+     <div class="select-box" onclick="toggleDropdown()">
+        <span id="selected-text">Select a type</span>
+        <span class="arrow">▼</span>
+     </div> 
+
+      <div id="checkboxes" class="dropdown-content">
+        <label><input type="radio" name="category" value="nature" onchange="updateSelection(this)"> Nature</label>
+        <label><input type="radio" name="category" value="food" onchange="updateSelection(this)"> Food</label>
+        <label><input type="radio" name="category" value="entertainment" onchange="updateSelection(this)"> Entertainment</label>
+        <label><input type="radio" name="category" value="other" onchange="updateSelection(this)"> Other</label>
+      </div>
+      </div>
+</div>
+
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="script.js"></script>
 </body>

@@ -11,11 +11,34 @@ html, body {
 h1 {
   font-family: "Fahkwang", sans-serif;
   font-weight: 700;
+  font-size: 2em;
   font-style: normal;
   text-align: center;
-  margin-top: 20px;
+  margin-top: 40px;
   color: #f33900;
   opacity: .8;
+}
+
+label {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 700;
+  font-size: 1.2em;
+  font-style: normal;
+  color: #f33900;
+}
+
+input[type="text"] {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  font-style: normal;
+  margin-left: 10px;
+  padding: 5px;
+  border: 2px solid #f33900;
+  border-radius: 5px;
+  width:46%;
+  max-width: 200px;
+  box-sizing: border-box;
 }
 
 #map {
@@ -100,4 +123,55 @@ h1 {
   font-family: "Fahkwang", sans-serif;
   font-weight: 700;
   font-style: italic;
+}
+
+.multiselect {
+  width: 250px;
+  position: relative;
+  font-family: sans-serif;
+}
+.select-box {
+  border: 1px solid #f33900;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  background: #ffffff;
+  font-family: "Fahkwang", sans-serif;
+  color: #f33900;
+  font-weight: 700;
+  font-size: 1.2em;
+  margin-top: 20px;
+}
+.dropdown-content {
+  display: none; 
+  position: absolute;
+  background-color: #ffffff;
+  min-width: 100%;
+  border: 1px solid #f33900;
+  border-top: none;
+  z-index: 1;
+  box-sizing: border-box;
+}
+.dropdown-content label {
+  display: block;
+  padding: 10px;
+  cursor: pointer;
+}
+.dropdown-content label:hover {
+  background-color: #f7e6f6;
+}
+.show {
+  display: block !important; 
+}
+
+.form-container {
+  position: absolute;
+  height: 60%;
+  width: 50%;
+  bottom: 0;
+  left: 0;
+  margin: 20px;
+  font-family: "Fahkwang", sans-serif;
+  color: #f33900;
 }
